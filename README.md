@@ -120,6 +120,8 @@ The payoff compounds: variables and files get named consistently, the codebase g
 
 **The fix** is feedback loops: static types, browser access, and real tests. [`/tdd`](./skills/tdd/SKILL.md) drives a red-green-refactor loop — failing test first, then the fix — and carries opinions about what separates a good test from a useless one.
 
+[`/test-pyramid`](./skills/test-pyramid/SKILL.md) decides *where* each test lives — mostly fast unit tests, some integration, a few E2E for the journeys that matter — and audits a suite that has drifted into an ice-cream cone.
+
 When something is already broken, [`/bug-finder`](./skills/bug-finder/SKILL.md) refuses to theorise until it has one command that reliably goes red on *this* bug, then minimises, hypothesises, fixes, and locks it down with a regression test.
 
 ### #4: We built a ball of mud
@@ -150,6 +152,7 @@ Skills split on one axis: **who can invoke them.**
 | [`triage`](./skills/triage/SKILL.md) | Move incoming issues and external PRs through a state machine of triage roles into agent-ready briefs. |
 | [`wayfinder`](./skills/wayfinder/SKILL.md) | Plan work too big for one session as a map of decision tickets, resolved one at a time until the way is clear. |
 | [`improve-codebase-architecture`](./skills/improve-codebase-architecture/SKILL.md) | Scan for deepening opportunities, report them visually, then grill through whichever one you pick. |
+| [`coding-standards`](./skills/coding-standards/SKILL.md) | Interview whoever runs it to build `CODING_STANDARDS.md` — the judgement-call rules `/code-review` enforces. Bootstrap, add a rule after a miss, or prune. |
 | [`handoff`](./skills/handoff/SKILL.md) | Compact the current conversation into a document another agent can pick up. |
 | [`teach`](./skills/teach/SKILL.md) | Teach you a concept across multiple sessions, using the current directory as a stateful workspace. |
 
@@ -160,7 +163,8 @@ Skills split on one axis: **who can invoke them.**
 | [`grilling`](./skills/grilling/SKILL.md) | The interview primitive behind `grill-me`, `grill-with-docs`, `triage` and `wayfinder`. |
 | [`tdd`](./skills/tdd/SKILL.md) | Red-green-refactor, one vertical slice at a time, with opinions on what makes a test worth keeping. |
 | [`bug-finder`](./skills/bug-finder/SKILL.md) | Disciplined diagnosis loop for hard bugs and performance regressions. Feedback loop first, theories second. |
-| [`code-review`](./skills/code-review/SKILL.md) | Two-axis review of a diff — Standards and Spec — run as parallel sub-agents so neither pollutes the other. |
+| [`test-pyramid`](./skills/test-pyramid/SKILL.md) | Keep the suite pyramid-shaped (70/20/10): place new tests at the lowest layer that catches the bug, audit an existing suite's balance, check a diff's tests. |
+| [`code-review`](./skills/code-review/SKILL.md) | Review of a diff on separate axes — Standards, Spec and Test shape — run as parallel sub-agents so none pollutes another. |
 | [`domain-modeling`](./skills/domain-modeling/SKILL.md) | Build and sharpen the project's ubiquitous language; record hard-to-reverse decisions as ADRs. |
 | [`codebase-design`](./skills/codebase-design/SKILL.md) | Vocabulary for deep modules — interface, depth, seam, adapter, leverage, locality. |
 | [`prototype`](./skills/prototype/SKILL.md) | A throwaway prototype that answers one design question. Keep the answer, delete the code. |
