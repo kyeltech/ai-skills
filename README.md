@@ -122,6 +122,8 @@ The payoff compounds: variables and files get named consistently, the codebase g
 
 [`/test-pyramid`](./skills/test-pyramid/SKILL.md) decides *where* each test lives — mostly fast unit tests, some integration, a few E2E for the journeys that matter — and audits a suite that has drifted into an ice-cream cone.
 
+[`/maestro-testing`](./skills/maestro-testing/SKILL.md) writes, runs and reviews end-to-end flows for mobile apps, and refuses the shortcuts that let a flow pass while the app is broken.
+
 When something is already broken, [`/bug-finder`](./skills/bug-finder/SKILL.md) refuses to theorise until it has one command that reliably goes red on *this* bug, then minimises, hypothesises, fixes, and locks it down with a regression test.
 
 ### #4: We built a ball of mud
@@ -164,6 +166,7 @@ Skills split on one axis: **who can invoke them.**
 | [`tdd`](./skills/tdd/SKILL.md) | Red-green-refactor, one vertical slice at a time, with opinions on what makes a test worth keeping. |
 | [`bug-finder`](./skills/bug-finder/SKILL.md) | Disciplined diagnosis loop for hard bugs and performance regressions. Feedback loop first, theories second. |
 | [`test-pyramid`](./skills/test-pyramid/SKILL.md) | Keep the suite pyramid-shaped (70/20/10): place new tests at the lowest layer that catches the bug, audit an existing suite's balance, check a diff's tests. |
+| [`maestro-testing`](./skills/maestro-testing/SKILL.md) | Maestro end-to-end flows for any mobile app: write them, see them go red, debug a failure, and find the ones that pass over a bug. |
 | [`code-review`](./skills/code-review/SKILL.md) | Review of a diff on separate axes — Standards, Spec and Test shape — run as parallel sub-agents so none pollutes another. |
 | [`domain-modeling`](./skills/domain-modeling/SKILL.md) | Build and sharpen the project's ubiquitous language; record hard-to-reverse decisions as ADRs. |
 | [`codebase-design`](./skills/codebase-design/SKILL.md) | Vocabulary for deep modules — interface, depth, seam, adapter, leverage, locality. |
