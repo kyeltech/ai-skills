@@ -54,6 +54,13 @@ Not feature work — upkeep.
 - **`/maestro-testing`** — the end-to-end layer for a mobile app. Write a flow, work out why one failed, or review a suite for flows that pass while the app is broken. Also reached for automatically when you touch a Maestro flow.
 - **`/improve-codebase-architecture`** — run whenever you have a spare moment to keep the codebase good for agents to operate in. It surfaces **deepening opportunities**; picking one _generates an idea_ you can take into the main flow at `/grill-with-docs`. It's the survey that finds the candidates; **`/codebase-design`** (below) is the bench you design the chosen one on.
 
+## Shipping it
+
+After the main flow, when the work is going out to people.
+
+- **`/release-notes`** — what's new, in users' words, for every place the project shows it. Works from the diff since the last build people have, and leaves out faults nobody ever met.
+- **`/app-video`** — a demo or launch video filmed from the real app. Also for bringing an old one up to date.
+
 ## Vocabulary underneath
 
 Two model-invoked references that run *beneath* the other skills — each the single source of truth for its vocabulary. Reach for them directly when the **words**, not the process, are the problem; or let the skills above pull them in.

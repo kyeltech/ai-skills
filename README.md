@@ -134,6 +134,12 @@ When something is already broken, [`/bug-finder`](./skills/bug-finder/SKILL.md) 
 
 [`/improve-codebase-architecture`](./skills/improve-codebase-architecture/SKILL.md) surveys the codebase for deepening opportunities and hands you the candidates as an HTML report. Run it every few days. It's a survey, not a rescue — it will find real candidates in an old codebase, but it won't untangle the mud for you.
 
+### #5: It shipped, and nobody can tell
+
+**The problem.** The work is done, and then the changelog says "bug fixes and improvements" and the demo video still shows last month's app.
+
+**The fix** is to make both from what's really there. [`/release-notes`](./skills/release-notes/SKILL.md) reads the diff since the last build people have, and cuts any line it can't prove. [`/app-video`](./skills/app-video/SKILL.md) films the real app from a script, so an update is a few changed lines and another render.
+
 ## Reference
 
 Skills split on one axis: **who can invoke them.**
@@ -167,6 +173,8 @@ Skills split on one axis: **who can invoke them.**
 | [`bug-finder`](./skills/bug-finder/SKILL.md) | Disciplined diagnosis loop for hard bugs and performance regressions. Feedback loop first, theories second. |
 | [`test-pyramid`](./skills/test-pyramid/SKILL.md) | Keep the suite pyramid-shaped (70/20/10): place new tests at the lowest layer that catches the bug, audit an existing suite's balance, check a diff's tests. |
 | [`maestro-testing`](./skills/maestro-testing/SKILL.md) | Maestro end-to-end flows for any mobile app: write them, see them go red, debug a failure, and find the ones that pass over a bug. |
+| [`release-notes`](./skills/release-notes/SKILL.md) | Release notes, changelogs and store text users understand, with every line checked against the diff. |
+| [`app-video`](./skills/app-video/SKILL.md) | Make or update a demo video by filming the app's real screens from a script, with captions and sound. |
 | [`code-review`](./skills/code-review/SKILL.md) | Review of a diff on separate axes — Standards, Spec and Test shape — run as parallel sub-agents so none pollutes another. |
 | [`domain-modeling`](./skills/domain-modeling/SKILL.md) | Build and sharpen the project's ubiquitous language; record hard-to-reverse decisions as ADRs. |
 | [`codebase-design`](./skills/codebase-design/SKILL.md) | Vocabulary for deep modules — interface, depth, seam, adapter, leverage, locality. |

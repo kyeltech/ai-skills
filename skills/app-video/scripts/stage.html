@@ -1,0 +1,17 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>stage</title><style>
+*{box-sizing:border-box}
+body{margin:0;overflow:hidden;position:relative;width:var(--W);height:var(--H);background:var(--bg);color:var(--ink);font-family:var(--font)}
+#cap{position:absolute;left:var(--pad);right:var(--pad);top:0;height:var(--capH);padding-bottom:var(--capGap);display:flex;align-items:flex-end;font-size:var(--capSize);line-height:1.1;font-weight:700;letter-spacing:-.028em;text-wrap:balance;white-space:pre-line}
+#clip{position:absolute;left:0;top:var(--capH);width:var(--W);height:calc(var(--H) - var(--capH));overflow:hidden}
+#device{position:absolute;left:var(--devX);top:0;width:var(--devW);height:var(--devH);transform-origin:0 0;background:#050706;border-radius:var(--outer);box-shadow:0 0 0 2px rgba(255,255,255,.18)}
+#screen{position:absolute;left:var(--edge);top:var(--edge);width:var(--scrW);height:var(--scrH);border-radius:var(--inner);overflow:hidden;background:#fff}
+iframe{position:absolute;left:0;top:0;width:var(--viewW);height:var(--viewH);border:0;transform:scale(var(--k));transform-origin:0 0}
+#dot{position:absolute;width:76px;height:76px;margin:-38px 0 0 -38px;border-radius:50%;background:rgba(20,30,26,.28);border:4px solid rgba(255,255,255,.95);box-shadow:0 2px 14px rgba(0,0,0,.35);opacity:0;pointer-events:none}
+#bar{display:none;position:absolute;left:0;top:0;width:var(--viewW);height:var(--barH);transform:scale(var(--k));transform-origin:0 0;pointer-events:none;color:#14201a;font:600 17px var(--font)}
+.phone #bar{display:block}
+#bar b{position:absolute;left:44px;top:20px}#bar i{position:absolute;left:50%;top:12px;width:126px;height:35px;margin-left:-63px;border-radius:18px;background:#000}
+#end{position:absolute;inset:0;background:var(--bg);opacity:0;pointer-events:none;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 var(--pad)}
+#end img{max-width:30%;max-height:22%}#end img:not([src]){display:none}
+#end b{font-size:calc(var(--capSize)*1.9);letter-spacing:-.035em;margin-top:.2em}#end span{font-size:calc(var(--capSize)*.7);opacity:.78;margin-top:.6em}
+</style></head><body><div id="cap"></div><div id="clip"><div id="device"><div id="screen"><iframe id="app"></iframe><div id="bar"><b></b><i></i></div><div id="dot"></div></div></div></div>
+<div id="end"><img alt=""><b></b><span></span></div></body></html>
