@@ -51,6 +51,7 @@ Not feature work — upkeep.
 
 - **`/coding-standards`** — the rulebook `/code-review` enforces. Run it once per repo to **bootstrap** `CODING_STANDARDS.md` by interview, then **add** a rule whenever a review lets a judgement-call mistake through, and **prune** now and then. Mechanical rules become lint or CI checks instead of prose.
 - **`/test-pyramid`** — audit the suite's shape: counts per layer against 70/20/10, the E2E tests to push down, the seams with no integration test, where the flake clusters. Also reached for automatically when placing new tests and inside `/code-review`.
+- **`/maestro-testing`** — the end-to-end layer for a mobile app. Write a flow, work out why one failed, or review a suite for flows that pass while the app is broken. Also reached for automatically when you touch a Maestro flow.
 - **`/improve-codebase-architecture`** — run whenever you have a spare moment to keep the codebase good for agents to operate in. It surfaces **deepening opportunities**; picking one _generates an idea_ you can take into the main flow at `/grill-with-docs`. It's the survey that finds the candidates; **`/codebase-design`** (below) is the bench you design the chosen one on.
 
 ## Vocabulary underneath
